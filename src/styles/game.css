@@ -1,0 +1,6 @@
+*{box-sizing:border-box}
+body{margin:0;background:#0c162c;font-family:system-ui,sans-serif}
+button,select,input{font:inherit}
+button{cursor:pointer}
+#app .voyage{min-height:100dvh;border-radius:0}
+body:has(.paper){background:#fff9ea}
